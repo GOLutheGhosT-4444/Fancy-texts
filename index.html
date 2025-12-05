@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✅ STABLE Stylish Name Generator | 60+ Fancy Fonts</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <style>
+    
+    @import url("https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css");
+    
+        /* --- CORE VARIABLES (Premium Theme) --- */
+        :root {
+            --primary: #7f4cff;
+            --primary-light: #f5e9ff;
+            --gradient: linear-gradient(135deg, #7f4cff 0%, #9d70ff 100%);
+            --bg-body: #f7f8f9;
+            --bg-card: #ffffff;
+            --text-main: #2d3436;
+            --text-muted: #636e72;
+            --shadow: 0 4px 20px rgba(127, 76, 255, 0.1);
+            --border: 1px solid #e1e1e1;
+            --radius: 12px;
+        }
+
+        /* --- RESET & TYPOGRAPHY --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; -webkit-tap-highlight-color: transparent; }
+        body { background-color: var(--bg-body); color: var(--text-main); padding-bottom: 50px; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        
+        /* Font Support */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        /* --- HEADER --- */
+        header {
+            background: var(--bg-card);
+            padding: 15px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.2rem; }
+        .logo i { color: var(--primary); font-size: 1.5rem; }
+        .menu-btn { font-size: 1.5rem; color: var(--text-main); cursor: pointer; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            text-align: center;
+            padding: 40px 20px 20px;
+            background: white;
+            border-bottom: 1px solid #eee;
+        }
+        .hero h1 { font-size: 1.8rem; margin-bottom: 10px; color: var(--text-main); }
+        .hero h1 span { color: var(--primary); }
+        .hero p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 25px; }
+
+        /* --- INPUT BOX (Sticky on Mobile) --- */
+        .input-container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 900;
+        }
+        .input-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+            background: #f1f2f6;
+            border-radius: var(--radius);
+            padding: 5px;
+            border: 2px solid transparent;
+            transition: 0.3s;
+        }
+        .input-wrapper:focus-within {
+            border-color: var(--primary);
+            background: white;
+            box-shadow: var(--shadow);
+        }
+        .input-wrapper input {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            background: transparent;
+            font-size: 1rem;
+            outline: none;
+        }
+        .input-actions {
+            display: flex;
+            gap: 10px;
+            padding-right: 10px;
+        }
+        .action-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: 0.2s;
+        }
+        .action-btn:active { transform: scale(0.95); }
+
+        /* --- CATEGORY SLIDER (Horizontal Scroll) --- */
+        .category-nav {
+            background: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 60px; /* Below header */
+            z-index: 800;
+            border-bottom: 1px solid #eee;
+        }
+        .scroll-wrapper {
+            display: flex;
+            overflow-x: auto;
+            gap: 10px;
+            padding: 0 20px;
+            scrollbar-width: none; /* Firefox */
+        }
+        .scroll-wrapper::-webkit-scrollbar { display: none; } /* Chrome */
+        
+        .cat-pill {
+            background: var(--bg-body);
+            border: 1px solid #eee;
+            padding: 8px 16px;
+            border-radius: 50px;
+            white-space: nowrap;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: 0.3s;
+        }
+        .cat-pill i { font-size: 1.1rem; }
+        .cat-pill:hover { background: #eee; }
+        .cat-pill.active {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 10px rgba(127, 76, 255, 0.3);
+        }
+
+        /* --- CONTROLS BAR (Sticky) --- */
+        .controls-bar {
+            max-width: 1000px;
+            margin: 20px auto 10px;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .status-text { font-weight: 600; color: var(--primary); display: flex; align-items: center; gap: 5px; }
+        
+        .controls-right { display: flex; gap: 10px; }
+        .control-group {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            display: flex;
+            overflow: hidden;
+        }
+        .ctrl-btn {
+            border: none;
+            background: white;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            color: var(--text-main);
+            border-right: 1px solid #eee;
+            transition: 0.2s;
+        }
+        .ctrl-btn:last-child { border-right: none; }
+        .ctrl-btn:hover { background: #f9f9f9; }
+        .ctrl-btn.active { background: var(--primary-light); color: var(--primary); font-weight: 600; }
+
+        /* --- OUTPUT GRID --- */
+        .results-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* Responsive Grid */
+            gap: 15px;
+        }
+        /* List View Modifier */
+        .results-container.list-view {
+            grid-template-columns: 1fr;
+        }
+
+        .font-card {
+            background: white;
+            border: 1px solid #eee;
+            border-radius: var(--radius);
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+        .font-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+        .font-text {
+            font-size: 16px; /* Base size */
+            word-break: break-all;
+            margin-right: 10px;
+            font-weight: 500;
+        }
+        .copy-badge {
+            background: var(--primary-light);
+            color: var(--primary);
+            font-size: 0.8rem;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+            border: 1px solid transparent;
+            white-space: nowrap;
+        }
+        .font-card:hover .copy-badge {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* --- ADS PLACEHOLDER --- */
+        .ad-box {
+            max-width: 800px;
+            margin: 30px auto;
+            height: 100px;
+            background: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #adb5bd;
+            border-radius: 8px;
+            border: 2px dashed #ced4da;
+            font-weight: 600;
+        }
+
+        /* --- TOAST NOTIFICATION --- */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: #333;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            opacity: 0;
+            transition: 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            z-index: 2000;
+        }
+        .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+        .toast i { color: #4cd137; }
+
+        /* --- MOBILE OPTIMIZATION --- */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.5rem; }
+            .controls-bar { flex-direction: column; gap: 10px; align-items: flex-start; }
+            .controls-right { width: 100%; justify-content: space-between; }
+            .results-container { grid-template-columns: 1fr; } 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><i class="ri-quill-pen-line"></i> StylishNames</div>
+        <div class="menu-btn"><i class="ri-menu-4-line"></i></div>
+    </header>
+
+    <section class="hero">
+        <h1>Generate <span>Stylish Fonts</span> & <br>Cool Nicknames</h1>
+        <p>Copy & Paste for Instagram, Free Fire, PUBG & WhatsApp</p>
+        
+        <div class="input-container">
+            <div class="input-wrapper">
+                <input type="text" id="userInput" placeholder="Type here (e.g. Stylish Name)..." oninput="generateAll()">
+                <div class="input-actions">
+                    <button class="action-btn" onclick="pasteText()"><i class="ri-clipboard-line"></i></button>
+                    <button class="action-btn" style="background:#ff4757" onclick="clearText()"><i class="ri-close-line"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="ad-box"></div>
+
+    <nav class="category-nav">
+        <div class="scroll-wrapper" id="categoryWrapper">
+            <div class="cat-pill active" onclick="filterCat('all', this)"><i class="ri-apps-line"></i> All</div>
+            <div class="cat-pill" onclick="filterCat('gaming', this)"><i class="ri-gamepad-line"></i> Gaming</div>
+            <div class="cat-pill" onclick="filterCat('aesthetic', this)"><i class="ri-sparkling-line"></i> Aesthetic</div>
+            <div class="cat-pill" onclick="filterCat('love', this)"><i class="ri-heart-3-line"></i> Love</div>
+            <div class="cat-pill" onclick="filterCat('strike', this)"><i class="ri-flashlight-line"></i> Strike/Error</div>
+            <div class="cat-pill" onclick="filterCat('frame', this)"><i class="ri-box-3-line"></i> Frames</div>
+            <div class="cat-pill" onclick="filterCat('sad', this)"><i class="ri-emotion-sad-line"></i> Sad</div>
+            <div class="cat-pill" onclick="filterCat('music', this)"><i class="ri-music-2-line"></i> Music</div>
+        </div>
+    </nav>
+
+    <div class="controls-bar">
+        <div class="status-text"><i class="ri-magic-line"></i> <span id="countDisplay">0</span> Styles Generated</div>
+        <div class="controls-right">
+            <div class="control-group">
+                <button class="ctrl-btn" onclick="changeSize(-2)">A-</button>
+                <button class="ctrl-btn" onclick="resetSize()">Aa</button>
+                <button class="ctrl-btn" onclick="changeSize(2)">A+</button>
+            </div>
+            <div class="control-group">
+                <button class="ctrl-btn active" id="btnList" onclick="setLayout('list')"><i class="ri-list-check"></i></button>
+                <button class="ctrl-btn" id="btnGrid" onclick="setLayout('grid')"><i class="ri-layout-grid-fill"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="results-container list-view" id="outputArea">
+        </div>
+
+    <div class="ad-box"></div>
+
+    <div class="toast" id="toastMsg">
+        <i class="ri-checkbox-circle-fill"></i> Copied to Clipboard!
+    </div>
+
+    <script>
+        // --- 1. ENGINE: Mappings (Stabilized and Increased) ---
+        const fonts = {
+            serif_bold: "𝐚𝐛𝐜𝐝𝐞𝐟𝐠𝐡𝐢𝐣𝐤𝐥𝐦𝐧𝐨𝐩𝐪𝐫𝐬𝐭𝐮𝐯𝐰𝐱𝐲𝐳𝐀ＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ",
+            serif_italic: "𝑎𝑏𝑐ｄ𝑒𝑓𝑔ｈ𝑖𝑗𝑘𝑙𝑚𝑛𝑜𝑝𝑞𝑟𝑠𝑡ｕ𝑣𝑤𝑥𝑦ｚ𝐴𝐵𝐶Ｄ𝐸𝐹𝐺Ｈ𝐼ＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ",
+            // NEW STABLE SANS FONTS (Replaced unstable ones)
+            sans_bold: "𝗮𝗯𝗰𝗱𝗲𝗳𝗴𝗵𝗶𝗷𝗸𝗹𝗺𝗻𝗼𝗽𝗊𝗿𝘀𝘁𝘂𝘃𝘄𝘅𝘆𝘇𝗔Ｂ𝗖𝗗𝗘𝗙𝗚𝗛𝗜𝗝𝗞𝗟ＭＮＯＰ𝗤𝗥𝗦𝗧𝗨𝗩𝗪𝗫𝗬𝗭", 
+            sans_italic: "𝘢𝘣𝘤𝘥𝘦𝘧𝘨𝘩𝘪𝘫𝘬𝘭𝘮𝘯𝘰𝘱𝘲𝘳𝘴𝘵𝘶𝘷𝘸𝘹𝘺𝘻𝘈𝘉𝘊𝘋𝘌𝘍𝘎𝘏𝘐𝘑𝘒𝘓𝘔𝘕𝘖𝘗𝘘𝘙𝘚𝘛𝘜𝘝𝘞𝘟𝘠𝘡", 
+            // Existing Script/Gothic (These are usually stable)
+            script: "𝒶𝒷𝒸𝒹𝑒𝒻𝑔𝒽𝒾𝒿𝓀𝓁𝓂𝓃𝑜𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏𝒜𝐵𝒞𝒟𝐸𝐹𝒢𝐻𝐼𝒥𝒦𝐿𝑀𝒩𝒪𝒫𝒬𝑅𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵",
+            script_bold: "𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃𝓐𝓑𝓒𝓓𝓔𝓕𝓖𝓗𝓘𝓙𝓚𝓛𝓜𝓝𝓞𝓟𝓠𝓡𝓢𝓣𝓤𝓥𝓦𝓧𝓨𝓩",
+            gothic: "𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷𝔄𝔅ℭ𝔇𝔈𝔉𝔊ℌℑ𝔍𝔎𝔏𝔐𝔑𝔒𝔓𝔔ℜ𝔖𝔗𝔘𝔙𝔚𝔛𝔜ℨ",
+            gothic_bold: "𝖆𝖇𝖈𝖉𝖊𝖋𝖌𝖍𝖎𝖏𝖐𝖑𝖒𝖓𝖔𝖕𝖖𝖗𝖘𝖙𝖚𝖛𝖜𝖝𝖞𝖟𝕬𝕭𝕮𝕯𝕰𝕱𝕲𝕳𝕴𝕵𝕶𝕷𝕸𝕹𝕺𝕻𝕼𝕽𝕾𝕿𝖀𝖁𝖂𝖃𝖄𝖅",
+            doublestruck: "𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ",
+            circled: "ⓐⓑⓒⓓⓔⓕⓖⓗⓘ🅹ⓚⓛⓜⓝⓞⓟ🆀ⓡⓢⓣⓤⓥⓦⓧⓨⓩⒶＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ",
+            boxed: "🄰🄱🄲🄳🄴🄵🄶🄷🄸🄹🄺🄻🄼🄽🄾🄿🅀🅁🅂🅃🅄🅅🅆🅇🅈🅉",
+            monospace: "𝚊𝚋𝚌𝚍𝚎𝚏𝚐𝚑𝚒𝚓𝚔𝚕𝚖𝚗𝚘𝚙𝚚𝚛𝚜𝚝𝚞𝚟𝚠𝚡𝚢𝚣𝙰𝙱𝙲𝙳Ｅ𝙵𝙶𝙷𝙸𝙹𝙺𝙻𝙼𝙽𝙾𝙿𝚀𝚁𝚂𝚃𝚄𝚅𝚆𝚇𝚈𝚉",
+            wide_text: "ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ",
+            small_caps: "ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘQʀꜱᴛᴜᴠᴡxʏᴢᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘQʀꜱᴛᴜᴠᴡxʏᴢ",
+            dots: "ḁḃċḋėḟġḧïĵḳḷṁṅöṗqṙṡẗüṿẇẋÿżẠḄĊḌẸḞĠḤỊḶḲḺṀṄỌṔQṘṠṬÜṾẄẌẎẒ"
+        };
+        const normal = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+        // --- 2. DECORATORS (Stabilized Symbols) ---
+        const decorators = {
+            gaming: [
+                {p: "︻デ═一 ", s: ""}, {p: "꧁༒", s: "༒꧂"}, {p: "★彡", s: "彡★"}, {p: "×͜×ㅤ", s: "ㅤ×͜×"},
+                {p: "亗ㅤ", s: "ㅤ亗"}, {p: "ᯓ★", s: "★ᯓ"}, {p: "⚡", s: "⚡"}, {p: "꧁☬", s: "☬꧂"},
+                {p: "░", s: "░"}, {p: "᭄ᴳᵒᵈ", s: "࿐"}, {p: "Vɪᴘツ", s: ""}, {p: "Tɪᴛᴀɴ", s: "⚔️"}
+            ],
+            aesthetic: [
+                {p: "✨", s: "✨"}, {p: "⋆ ˚ ｡ ⋆ ☁️ ", s: " ☁️ ⋆ ˚ ｡ ⋆"}, {p: "✧･ﾟ: * ", s: " *:･ﾟ✧"}, {p: "✿ ", s: " ✿"},
+                {p: "☾𓂃 ", s: " 𓂃☽"}, {p: "⚜️ ", s: " ⚜️"}, {p: "°º¤ø,¸ ", s: " ¸,ø¤º°"}, {p: "🎧 ", s: " 🎧"}
+            ],
+            love: [
+                {p: "♥︎", s: "♥︎"}, {p: "❥ ", s: ""}, {p: "꧁༒☬ ", s: " ☬༒꧂"}, {p: "ღ ", s: " ღ"},
+                {p: "𓆩♡𓆪 ", s: " 𓆩♡𓆪"}, {p: "(◍•ᴗ•◍) ", s: ""}, {p: "♡", s: "♡"}, {p: "🧸 ", s: " 🧸"}
+            ],
+            frame: [
+                {p: "【 ", s: " 】"}, {p: "『 ", s: " 』"}, {p: "| | | ", s: " | | |"}, {p: "║▌│█║▌│ ", s: " ║▌│█║▌│"},
+                {p: "[ ", s: " ]"}, {p: "𓊙 ", s: " 𓊙"}, {p: "╔═", s: "═╗"}, {p: "╚═", s: "═╝"}
+            ],
+            sad: [
+                {p: "☹︎ ", s: " ☹︎"}, {p: "💔 ", s: " 💔"}, {p: "•.¸♡ ", s: " ♡¸.•"}, {p: "༶ ", s: " ༶"},
+                {p: "🥺 ", s: " 🥺"}, {p: "💀 ", s: " 💀"}, {p: "🥀", s: "🥀"}
+            ],
+            music: [
+                {p: "🎵 ", s: " 🎵"}, {p: "🎤 ", s: " 🎤"}, {p: "🎧 ", s: " 🎧"}, {p: "🎶 ", s: " 🎶"},
+                {p: "🥁 ", s: " 🥁"}, {p: "𝄞 ", s: " 𝄞"}
+            ],
+            // STABILIZED STRIKE/GLITCH EFFECTS
+            strike: [
+                 {p: "", s: "̵"}, // Combine strikethrough (Stable Glitch)
+                 {p: "", s: "̷"}, // Combine solidus (Stable Glitch)
+                 {p: "", s: "̴"}, // Combine tilde (Stable Glitch)
+                 {p: "⃠", s: "⃠"}, // Combine enclosure
+                 {p: "✘", s: "✘"}
+            ],
+             wave: [
+                {p: "〰️", s: "〰️"}, {p: "≋", s: "≋"}, {p: "⊱", s: "⊰"}, {p: "ᯤ", s: "ᯤ"}
+            ]
+        };
+
+        // --- 3. STATE ---
+        let currentSize = 18;
+        let activeCat = "all";
+
+        // --- 4. CORE FUNCTIONS ---
+        
+        function generateAll() {
+            let input = document.getElementById("userInput").value;
+            const output = document.getElementById("outputArea");
+            output.innerHTML = "";
+            let count = 0;
+
+            // Default Preview Text
+            let textToProcess = input || "Stylish Name";
+
+            // 1. Generate Mapped Fonts (Standard)
+            const generatedFonts = {};
+
+            // Processing all 15 base fonts
+            for (const key in fonts) {
+                if(activeCat !== "all" && !['serif_bold', 'sans_bold', 'gothic_bold'].includes(key)) continue; // Simple filter optimization
+                
+                let converted = "";
+                for (let i = 0; i < textToProcess.length; i++) {
+                    let char = textToProcess[i];
+                    let idx = normal.indexOf(char);
+                    
+                    // --- Custom Glitch/Strike Logic ---
+                    if (activeCat === 'strike' && fonts[key] === fonts['dots']) { // Use dots font as a base for stable strike
+                         // Skip simple strike generation in font loop
+                    } else {
+                        // Regular Font Mapping
+                        converted += (idx !== -1 && fonts[key][idx]) ? fonts[key][idx] : char;
+                    }
+                }
+                if (converted) {
+                    createCard(converted);
+                    generatedFonts[key] = converted;
+                    count++;
+                }
+            }
+            
+            // 2. Generate Decorated Styles (Now 50+ total)
+            const catKeys = activeCat === "all" ? Object.keys(decorators) : [activeCat];
+            
+            catKeys.forEach(cat => {
+                if(decorators[cat]) {
+                    decorators[cat].forEach(dec => {
+                        let base = textToProcess; 
+                        
+                        // Apply decorators to a bold/fancy font for extra variety
+                        if (textToProcess.length > 0) {
+                            if (cat === 'gaming') base = generatedFonts['gothic_bold'] || textToProcess;
+                            if (cat === 'aesthetic') base = generatedFonts['script_bold'] || textToProcess;
+                            if (cat === 'strike' && dec.p === '' && dec.s !== '⃠') {
+                                // Special handling for combining strike/glitch marks
+                                let glitchText = '';
+                                for (let i = 0; i < textToProcess.length; i++) {
+                                    glitchText += (generatedFonts['sans_bold'] || textToProcess[i]) + dec.s; // Apply combining mark
+                                }
+                                createCard(glitchText);
+                                count++;
+                                return; // Skip default createCard for this loop
+                            }
+                        }
+
+                        let finalResult = dec.p + base + dec.s;
+                        
+                        createCard(finalResult);
+                        count++;
+                    });
+                }
+            });
+
+            document.getElementById("countDisplay").innerText = count;
+        }
+
+        function createCard(text) {
+            const div = document.createElement("div");
+            div.className = "font-card";
+            div.style.fontSize = currentSize + "px";
+            div.onclick = function() { copyToClipboard(text); };
+            div.innerHTML = `
+                <div class="font-text">${text}</div>
+                <div class="copy-badge"><i class="ri-file-copy-line"></i> Copy</div>
+            `;
+            document.getElementById("outputArea").appendChild(div);
+        }
+
+        // --- 5. UI CONTROLS ---
+
+        function filterCat(cat, btn) {
+            activeCat = cat;
+            document.querySelectorAll('.cat-pill').forEach(el => el.classList.remove('active'));
+            btn.classList.add('active');
+            generateAll();
+        }
+
+        function changeSize(amount) {
+            currentSize += amount;
+            if(currentSize < 12) currentSize = 12;
+            if(currentSize > 32) currentSize = 32;
+            const cards = document.querySelectorAll('.font-card');
+            cards.forEach(c => c.style.fontSize = currentSize + "px");
+        }
+
+        function resetSize() {
+            currentSize = 18;
+            changeSize(0);
+        }
+
+        function setLayout(type) {
+            const container = document.getElementById("outputArea");
+            const btnList = document.getElementById("btnList");
+            const btnGrid = document.getElementById("btnGrid");
+
+            if(type === 'list') {
+                container.classList.add('list-view');
+                btnList.classList.add('active');
+                btnGrid.classList.remove('active');
+            } else {
+                container.classList.remove('list-view');
+                container.style.gridTemplateColumns = "repeat(auto-fill, minmax(250px, 1fr))";
+                btnList.classList.remove('active');
+                btnGrid.classList.add('active');
+            }
+        }
+
+        // --- 6. UTILITIES ---
+
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                const toast = document.getElementById("toastMsg");
+                toast.classList.add("show");
+                setTimeout(() => toast.classList.remove("show"), 2000);
+            });
+        }
+
+        function pasteText() {
+            navigator.clipboard.readText().then(text => {
+                document.getElementById("userInput").value = text;
+                generateAll();
+            });
+        }
+
+        function clearText() {
+            document.getElementById("userInput").value = "";
+            generateAll();
+            document.getElementById("userInput").focus();
+        }
+
+        // --- AUTO RUN ON LOAD ---
+        window.onload = function() {
+            generateAll(); 
+        };
+
+    </script>
+</body>
+</html>
